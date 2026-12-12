@@ -1,11 +1,11 @@
 [[Clp]]
 arch = "aarch64"
-git-tree-sha1 = "787fa7f403c3c80dbf3b73b2ade7a51655401272"
+git-tree-sha1 = "0e32baed089612f80b46322a2aac1e210d771e4f"
 os = "macos"
 
     [[Clp.download]]
-    sha256 = "316c0e38275258f257d656f278766fba5fb8ad6b6b7468784380c92411e05561"
-    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1101+0/Clp.v100.1700.1101.aarch64-apple-darwin.tar.gz"
+    sha256 = "7ab8a0a0a123e127a00efaa9c93a0eeb6f239e530dfc43f9eaaf76617141f200"
+    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1102+0/Clp.v100.1700.1102.aarch64-apple-darwin.tar.gz"
 [[Clp]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -15,7 +15,7 @@ os = "linux"
 
     [[Clp.download]]
     sha256 = "291b7e45b90fad58f5e20e16cae400370c93cf859b4c1a1d96fbbdc7a139cbd1"
-    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1101+0/Clp.v100.1700.1101.aarch64-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1102+0/Clp.v100.1700.1102.aarch64-linux-gnu-cxx11.tar.gz"
 [[Clp]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -25,7 +25,7 @@ os = "linux"
 
     [[Clp.download]]
     sha256 = "193b924187b133ea9625e3dffd452cb804f380fb1f7d5c50aabe365a1b5e0730"
-    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1101+0/Clp.v100.1700.1101.aarch64-linux-musl-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1102+0/Clp.v100.1700.1102.aarch64-linux-musl-cxx11.tar.gz"
 [[Clp]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -36,7 +36,7 @@ os = "linux"
 
     [[Clp.download]]
     sha256 = "82e21ca67fd015fdc4f0214e8f294ef81ff0be6d5902956a3a53be60c4181b5f"
-    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1101+0/Clp.v100.1700.1101.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1102+0/Clp.v100.1700.1102.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[Clp]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -47,7 +47,7 @@ os = "linux"
 
     [[Clp.download]]
     sha256 = "a926a76f8b8a950d338af9c8d445369f9e13903a2fc958f1fe3ad813b68e73d4"
-    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1101+0/Clp.v100.1700.1101.armv6l-linux-musleabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1102+0/Clp.v100.1700.1102.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[Clp]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -58,7 +58,7 @@ os = "linux"
 
     [[Clp.download]]
     sha256 = "5a738bea8e80bd0b60c846576441f579798e816f25e05660208395b64102cb69"
-    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1101+0/Clp.v100.1700.1101.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1102+0/Clp.v100.1700.1102.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[Clp]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -69,7 +69,7 @@ os = "linux"
 
     [[Clp.download]]
     sha256 = "6bc752cf6fb3cf6cd786f94496a64b8923248192d046636841bbaa32faa5a958"
-    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1101+0/Clp.v100.1700.1101.armv7l-linux-musleabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1102+0/Clp.v100.1700.1102.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[Clp]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -79,26 +79,26 @@ os = "linux"
 
     [[Clp.download]]
     sha256 = "321271b67096556f02ac5235cdf64c97255006db294c0e1c35598caf8a2c6042"
-    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1101+0/Clp.v100.1700.1101.i686-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1102+0/Clp.v100.1700.1102.i686-linux-gnu-cxx11.tar.gz"
 [[Clp]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "67b1ebad0d1a28513c247ea2f714f08ccb2085f0"
+git-tree-sha1 = "996a64438aafe4b6bfefe30627cde4160f7cb0ce"
 libc = "musl"
 os = "linux"
 
     [[Clp.download]]
-    sha256 = "bba9ab22c586dbe020c3eaf817623d5835e6934a248bf6ce1b57b8a878c7a0c4"
-    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1101+0/Clp.v100.1700.1101.i686-linux-musl-cxx11.tar.gz"
+    sha256 = "2da0c6fc4b910ad20764b663bf35fc3f32bade2327e56556e4dbaa9e913c244d"
+    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1102+0/Clp.v100.1700.1102.i686-linux-musl-cxx11.tar.gz"
 [[Clp]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "57d48b08c8692b3dc9c156938ab79fac56fc6e8a"
+git-tree-sha1 = "2d25af8eb336f3b5759c71807870c74da6d4eeea"
 os = "windows"
 
     [[Clp.download]]
-    sha256 = "31e9afd21708f922ba0a190282b848086b3ee6a664892d817b883cd7c274781d"
-    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1101+0/Clp.v100.1700.1101.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "6c7cfcfddf4cc376495fbb236ce00fafdc0c57c87a550575b4868be72db4b803"
+    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1102+0/Clp.v100.1700.1102.i686-w64-mingw32-cxx11.tar.gz"
 [[Clp]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
@@ -108,7 +108,7 @@ os = "linux"
 
     [[Clp.download]]
     sha256 = "3e3ba124bd6c2b65e29821762772a14e60d05e1446d6680a86d716e56532c241"
-    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1101+0/Clp.v100.1700.1101.powerpc64le-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1102+0/Clp.v100.1700.1102.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[Clp]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
@@ -118,15 +118,15 @@ os = "linux"
 
     [[Clp.download]]
     sha256 = "54d8a179a14831eb5cdcaa4d2390fd2fcd53f460419cf742f2f66458c2833b6f"
-    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1101+0/Clp.v100.1700.1101.riscv64-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1102+0/Clp.v100.1700.1102.riscv64-linux-gnu-cxx11.tar.gz"
 [[Clp]]
 arch = "x86_64"
-git-tree-sha1 = "3dbc609777b5b1bc220b7afee709152cb309a10d"
+git-tree-sha1 = "408ffd3428928648fee86f719fb9a4d45f86607f"
 os = "macos"
 
     [[Clp.download]]
-    sha256 = "7838655879472e7daa1a83834e418a3bccadb3319fc403128f8f71459f64c179"
-    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1101+0/Clp.v100.1700.1101.x86_64-apple-darwin.tar.gz"
+    sha256 = "fb863cec2bdd392035f5b3a9ec70d00f475f804565bf32b2a1125af06e160193"
+    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1102+0/Clp.v100.1700.1102.x86_64-apple-darwin.tar.gz"
 [[Clp]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -136,7 +136,7 @@ os = "linux"
 
     [[Clp.download]]
     sha256 = "f12de58fe15f6a50eb93c9ea70e7e348c9e4fc35028ce9211cd1cc55080e3545"
-    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1101+0/Clp.v100.1700.1101.x86_64-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1102+0/Clp.v100.1700.1102.x86_64-linux-gnu-cxx11.tar.gz"
 [[Clp]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -146,13 +146,13 @@ os = "linux"
 
     [[Clp.download]]
     sha256 = "3cf39dea3371e10e8beda76b112aa57cda9347390a7e9e0356b16884ecb099c2"
-    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1101+0/Clp.v100.1700.1101.x86_64-linux-musl-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1102+0/Clp.v100.1700.1102.x86_64-linux-musl-cxx11.tar.gz"
 [[Clp]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2bfdf0e6f6e4ee50b65b690483400ec072a4be36"
+git-tree-sha1 = "f640422839388aa5c642f5232dc7346f7a2895d5"
 os = "windows"
 
     [[Clp.download]]
-    sha256 = "36c798d7e0aa346782587c11d1b5fb329a603231417ab4c0338ddf2110de19e1"
-    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1101+0/Clp.v100.1700.1101.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "2e4de7dd2c20231a8cff3e46a01408770df18595ad7d19363ab3440144a72448"
+    url = "https://github.com/JuliaBinaryWrappers/Clp_jll.jl/releases/download/Clp-v100.1700.1102+0/Clp.v100.1700.1102.x86_64-w64-mingw32-cxx11.tar.gz"

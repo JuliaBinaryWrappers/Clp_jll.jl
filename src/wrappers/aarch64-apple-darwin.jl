@@ -9,8 +9,8 @@ using libblastrampoline_jll
 using CompilerSupportLibraries_jll
 JLLWrappers.@generate_wrapper_header("Clp")
 JLLWrappers.@declare_library_product(libClp, "@rpath/libClp.1.dylib")
-JLLWrappers.@declare_library_product(libClpSolver, "@rpath/libClpSolver.1.dylib")
 JLLWrappers.@declare_library_product(libOsiClp, "@rpath/libOsiClp.1.dylib")
+JLLWrappers.@declare_library_product(libClpSolver, "@rpath/libClpSolver.1.dylib")
 JLLWrappers.@declare_executable_product(clp)
 function __init__()
     JLLWrappers.@generate_init_header(CoinUtils_jll, METIS_jll, Osi_jll, MUMPS_seq_jll, libblastrampoline_jll, CompilerSupportLibraries_jll)
@@ -21,14 +21,14 @@ function __init__()
     )
 
     JLLWrappers.@init_library_product(
-        libClpSolver,
-        "lib/libClpSolver.1.14.11.dylib",
+        libOsiClp,
+        "lib/libOsiClp.1.14.11.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@init_library_product(
-        libOsiClp,
-        "lib/libOsiClp.1.14.11.dylib",
+        libClpSolver,
+        "lib/libClpSolver.1.14.11.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 
